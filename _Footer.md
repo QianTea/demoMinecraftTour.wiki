@@ -1,0 +1,1 @@
+Thank you for reading the Minecraft Guide! We hope you find this information helpful in your adventures.
